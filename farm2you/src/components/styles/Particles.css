@@ -1,0 +1,39 @@
+.particles-wrapper {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  overflow: hidden;
+}
+
+.particles-wrapper .leaf {
+  position: absolute;
+  width: 28px;
+  height: 28px;
+  background-size: contain;
+  opacity: 0.85;
+  transform-origin: center;
+  filter: drop-shadow(0 2px 4px rgba(0,0,0,0.06));
+}
+
+/* Use fallback circular shapes for particles */
+.leaf-1 { left: 6%; top: 70%; animation: floatUp 12s linear infinite; }
+.leaf-2 { left: 18%; top: 80%; animation: floatUp 14s linear infinite; width: 32px; height: 32px;}
+.leaf-3 { left: 32%; top: 85%; animation: floatUp 10s linear infinite; }
+.leaf-4 { left: 46%; top: 75%; animation: floatUp 13s linear infinite; }
+.leaf-5 { left: 60%; top: 82%; animation: floatUp 11s linear infinite; }
+.leaf-6 { left: 74%; top: 78%; animation: floatUp 15s linear infinite; }
+.leaf-7 { left: 86%; top: 86%; animation: floatUp 12s linear infinite; }
+.leaf-8 { left: 12%; top: 60%; animation: floatUp 18s linear infinite; }
+.leaf-9 { left: 26%; top: 62%; animation: floatUp 16s linear infinite; }
+.leaf-10 { left: 52%; top: 68%; animation: floatUp 14s linear infinite; }
+
+/* fallback: if SVGs not provided, show small circles */
+.particles-wrapper .leaf { background-color: rgba(80,160,90,0.12); border-radius: 50%; }
+
+@keyframes floatUp {
+  0% { transform: translateY(0) rotate(0deg); opacity: 0; }
+  8% { opacity: 1; }
+  50% { transform: translateY(-40vh) rotate(40deg); opacity: 0.95; }
+  100% { transform: translateY(-85vh) rotate(360deg); opacity: 0; }
+}

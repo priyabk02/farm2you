@@ -1,0 +1,216 @@
+
+
+/* ===== AUTH PAGES STYLING ===== */
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--gradient-bg);
+  padding: 20px;
+  color: var(--text-primary);
+}
+
+.auth-card {
+  background: var(--bg-card);
+  backdrop-filter: blur(14px);
+  border-radius: 20px;
+  padding: 30px 25px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+}
+
+.auth-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 15px 35px var(--shadow);
+}
+
+.auth-card h3 {
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.form-control {
+  border-radius: 12px;
+  padding: 10px 14px;
+  font-size: 0.95rem;
+  border: 1px solid var(--border-color);
+  background-color: var(--bg-input);
+  color: var(--text-primary);
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-control:focus {
+  border-color: var(--border-focus);
+  box-shadow: 0 0 6px rgba(76, 175, 80, 0.3);
+}
+
+.login-btn {
+  background: var(--bg-button);
+  border: none;
+  font-weight: 600;
+  padding: 12px 0;
+  font-size: 1.1rem;
+  border-radius: 50px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  color: #ffffff;
+}
+
+.login-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px var(--shadow);
+}
+
+.small.text-decoration-none {
+  color: var(--text-secondary);
+}
+
+.small.text-decoration-none:hover {
+  text-decoration: underline;
+  color: var(--bg-button);
+}
+
+/* RESPONSIVE */
+@media (max-width: 576px) {
+  .auth-card {
+    padding: 25px 15px;
+  }
+  .login-btn {
+    font-size: 1rem;
+    padding: 10px 0;
+  }
+}
+
+/* Base card styling */
+.order-card {
+  transition: all 0.3s ease;
+  border-left: 6px solid transparent;
+  border-radius: 10px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+}
+
+/* Status-based styles */
+.order-card.pending {
+  border-left-color: #f0ad4e; /* Orange */
+  background-color: var(--bg-secondary);
+}
+
+.order-card.confirmed {
+  border-left-color: #5cb85c; /* Green */
+  background-color: var(--bg-secondary);
+}
+
+.order-card.shipped {
+  border-left-color: #0275d8; /* Blue */
+  background-color: var(--bg-secondary);
+}
+
+.order-card.delivered {
+  border-left-color: #28a745; /* Dark green */
+  background-color: var(--bg-secondary);
+}
+
+.order-card.cancelled {
+  border-left-color: #d9534f; /* Red */
+  background-color: var(--bg-secondary);
+}
+
+/* Badge improvements */
+.order-card .badge {
+  font-size: 0.9rem;
+  padding: 0.4em 0.7em;
+}
+
+/* Hover effect */
+.order-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px var(--shadow);
+}
+
+/* Typography */
+.order-card h5 {
+  font-weight: 600;
+}
+
+.order-card p {
+  margin-bottom: 0.5rem;
+}
+
+/* Small text */
+.order-card small {
+  color: var(--text-muted);
+}
+
+.orders-page {
+  padding: 20px 0;
+  background-color: #f8f9fa;
+  min-height: 100vh;
+}
+
+.order-card {
+  border-left: 6px solid #28a745;
+  border-radius: 12px;
+  padding: 15px;
+  transition: all 0.3s ease;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+}
+
+.eco-table th, .eco-table td {
+  vertical-align: middle !important;
+  text-align: center;
+}
+
+.eco-table td input {
+  text-align: center;
+}
+
+.order-card h3 {
+  font-weight: 600;
+}
+
+.order-card button {
+  transition: all 0.2s ease;
+}
+
+.order-card button:hover {
+  transform: translateY(-2px);
+}
+
+/* ===== Compact Language Toggle ===== */
+.lang-toggle {
+  position: fixed;
+  top: 95px;
+  right: 18px;
+  min-width: 58px;
+  height: 32px;
+  padding: 0 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 600;
+  color: #2e7d32;
+  cursor: pointer;
+  z-index: 9999;
+  transition: all 0.3s ease;
+}
+
+/* Hover */
+.lang-toggle:hover {
+  transform: scale(1.08);
+  box-shadow: 0 10px 22px rgba(46, 125, 50, 0.35);
+}
+
+/* Click feedback */
+.lang-toggle:active {
+  transform: scale(0.95);
+}

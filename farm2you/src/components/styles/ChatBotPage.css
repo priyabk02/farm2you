@@ -1,0 +1,147 @@
+/* ChatBotPage.css */
+
+/* Page background */
+.chatbot-page {
+  background: var(--gradient-bg);
+  min-height: 100vh;
+  padding-top: 40px;
+  color: var(--text-primary);
+}
+
+/* Card styling */
+.chatbot-card {
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+/* Header */
+.chatbot-header {
+  background: linear-gradient(90deg, #4caf50, #81c784);
+  color: white;
+  border-bottom: none;
+}
+
+.chatbot-header h4 {
+  margin: 0;
+  font-weight: 700;
+}
+
+.chatbot-header p {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+/* Body */
+.chatbot-body {
+  height: 450px;
+  overflow-y: auto;
+  padding: 1rem;
+  background: var(--bg-secondary);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Message rows */
+.message-row {
+  display: flex;
+  flex-direction: column;
+  max-width: 75%;
+  padding: 10px 14px;
+  border-radius: 12px;
+  position: relative;
+  animation: slide-in 0.3s ease-out;
+}
+
+/* User messages */
+.user-message {
+  align-self: flex-end;
+  background: #4caf50;
+  color: white;
+  border-bottom-right-radius: 0;
+}
+
+/* AI messages */
+.ai-message {
+  align-self: flex-start;
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+  border-bottom-left-radius: 0;
+}
+
+/* Message time */
+.message-time {
+  font-size: 0.75rem;
+  opacity: 0.7;
+  margin-top: 4px;
+  text-align: right;
+}
+
+/* Footer */
+.chatbot-footer {
+  background: var(--bg-card);
+  padding: 0.5rem;
+  border-top: none;
+  gap: 0.5rem;
+}
+
+.chatbot-footer input {
+  border-radius: 8px;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--border-color);
+  background: var(--bg-input);
+  color: var(--text-primary);
+}
+
+/* Send button */
+.chatbot-footer .btn-success {
+  background: #4caf50;
+  border: none;
+}
+
+.chatbot-footer .btn-success:hover {
+  background: #43a047;
+}
+
+/* Clear history button */
+.chatbot-header .btn-danger {
+  background: #e53935;
+  border: none;
+}
+
+.chatbot-header .btn-danger:hover {
+  background: #d32f2f;
+}
+
+/* Scrollbar styling */
+.chatbot-body::-webkit-scrollbar {
+  width: 8px;
+}
+
+.chatbot-body::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.chatbot-body::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb);
+  border-radius: 4px;
+}
+
+/* Slide-in animation */
+@keyframes slide-in {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .chatbot-body {
+    height: 350px;
+  }
+}

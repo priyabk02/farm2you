@@ -1,0 +1,19 @@
+.carousel-container {
+  display: flex;
+  overflow-x: hidden;
+  gap: 12px;
+  padding: 12px 0;
+}
+.carousel-video {
+  height: 200px;
+  border-radius: 12px;
+  object-fit: cover;
+  flex-shrink: 0;
+  transition: transform 0.3s ease;
+}
+.carousel-video:hover {
+  transform: scale(1.05);
+  cursor: pointer;
+}
+
+

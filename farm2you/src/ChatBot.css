@@ -1,0 +1,85 @@
+/* Floating Chat Button */
+.chat-icon {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  font-size: 30px;
+  background: green;
+  color: white;
+  padding: 14px;
+  border-radius: 50%;
+  cursor: pointer;
+  box-shadow: 0px 0px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* Floating Chatbox */
+.floating-chat {
+  position: fixed;
+  bottom: 90px;
+  right: 20px;
+  width: 320px;
+  background: #f7ffe7;
+  border-radius: 12px;
+  box-shadow: 0px 0px 18px rgba(0, 0, 0, 0.25);
+  padding: 12px;
+  animation: popup 0.3s ease-in-out;
+}
+
+@keyframes popup {
+  from { transform: scale(0.8); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.floating-chat h3 {
+  margin: 0;
+  text-align: center;
+  background: green;
+  color: white;
+  padding: 7px;
+  border-radius: 6px;
+}
+
+.messages-box {
+  height: 300px;
+  overflow-y: auto;
+  margin: 8px 0;
+  padding: 6px;
+}
+
+.user-msg {
+  text-align: right;
+  background: #c9ffc7;
+  margin: 6px;
+  padding: 6px;
+  border-radius: 10px;
+}
+
+.bot-msg {
+  text-align: left;
+  background: #fff1c3;
+  margin: 6px;
+  padding: 6px;
+  border-radius: 10px;
+}
+
+.input-row {
+  display: flex;
+  gap: 6px;
+}
+
+input {
+  flex: 1;
+  padding: 7px;
+  border-radius: 6px;
+  border: 1px solid gray;
+}
+
+button {
+  padding: 7px 12px;
+  background: green;
+  color: white;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}

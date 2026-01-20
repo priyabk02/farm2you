@@ -1,0 +1,112 @@
+.weather-display {
+  background: var(--gradient-bg);
+  border-radius: 15px;
+  padding: 2rem;
+  margin-top: 2rem;
+  box-shadow: 0 8px 25px var(--shadow);
+  color: var(--text-primary);
+}
+
+.weather-icon {
+  width: 120px;
+  height: 120px;
+}
+
+.weather-detail {
+  background: var(--bg-secondary);
+  border-radius: 10px;
+  padding: 1rem;
+  margin: 0.5rem;
+  color: var(--text-primary);
+}
+
+.weather-detail strong {
+  color: var(--text-primary);
+  display: block;
+  font-size: 0.9rem;
+}
+
+.weather-detail p {
+  color: var(--text-primary);
+  font-size: 1.2rem;
+  margin: 0.5rem 0 0 0;
+  font-weight: bold;
+}
+
+.eco-card {
+  border: 1px solid var(--border-color);
+  border-radius: 20px;
+  transition: all 0.4s ease;
+  cursor: pointer;
+  background: var(--bg-card);
+  box-shadow: 0 8px 25px var(--shadow);
+  overflow: hidden;
+  position: relative;
+  color: var(--text-primary);
+}
+
+.eco-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px var(--shadow);
+}
+
+.input-group .form-control {
+  border-radius: 25px 0 0 25px;
+  border: 2px solid var(--border-color);
+  padding: 0.75rem 1rem;
+  background: var(--bg-input);
+  color: var(--text-primary);
+}
+
+.input-group .btn {
+  border-radius: 0 25px 25px 0;
+  border: 2px solid var(--border-color);
+  border-left: none;
+  background: var(--bg-button);
+  color: white;
+}
+
+.input-group .btn:hover {
+  background: var(--bg-button);
+  border-color: var(--border-color);
+}
+
+@media (max-width: 768px) {
+  .weather-display {
+    padding: 1rem;
+  }
+
+  .weather-icon {
+    width: 100px;
+    height: 100px;
+  }
+
+  .display-4 {
+    font-size: 2.5rem;
+  }
+}
+
+.lang-toggle {
+  position: absolute;
+  top: 14px;
+  right: 16px;
+  padding: 6px 10px;
+  font-size: 12px;
+  font-weight: 600;
+  border-radius: 20px;
+  background: rgba(25, 135, 84, 0.12);
+  color: #198754;
+  cursor: pointer;
+  user-select: none;
+  transition: all 0.25s ease;
+}
+
+.lang-toggle:hover {
+  background: #198754;
+  color: #fff;
+  transform: scale(1.08);
+}
+
+.lang-toggle:active {
+  transform: scale(0.95);
+}

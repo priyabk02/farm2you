@@ -1,0 +1,210 @@
+/* ===========================
+   Global Page Styles
+=========================== */
+.orders-page {
+  padding: 2rem 1rem;
+  background-color: var(--bg-primary);
+  min-height: 100vh;
+  color: var(--text-primary);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* ===========================
+   Grid Layout for Orders
+=========================== */
+.orders-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 1.5rem;
+}
+
+/* ===========================
+   Order Card Base
+=========================== */
+.order-card {
+  border-left: 6px solid transparent;
+  border-radius: 14px;
+  padding: 20px;
+  transition: all 0.3s ease;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.order-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* ===========================
+   Status-based Card Colors & Icons
+=========================== */
+.order-card.pending {
+  border-left-color: #f0ad4e;
+  background: linear-gradient(145deg, var(--bg-secondary), #fff7e6);
+}
+
+.order-card.confirmed {
+  border-left-color: #5cb85c;
+  background: linear-gradient(145deg, var(--bg-secondary), #e6f9e6);
+}
+
+.order-card.shipped {
+  border-left-color: #0275d8;
+  background: linear-gradient(145deg, var(--bg-secondary), #e6f0fa);
+}
+
+.order-card.delivered {
+  border-left-color: #28a745;
+  background: linear-gradient(145deg, var(--bg-secondary), #e6f7ee);
+}
+
+.order-card.cancelled {
+  border-left-color: #d9534f;
+  background: linear-gradient(145deg, var(--bg-secondary), #fae6e6);
+}
+
+.status-icon {
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  margin-right: 5px;
+  vertical-align: middle;
+}
+
+/* ===========================
+   Typography
+=========================== */
+.order-card h5 {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: var(--text-primary);
+  font-size: 1.2rem;
+}
+
+.order-card p {
+  margin-bottom: 0.3rem;
+  color: var(--text-primary);
+  font-size: 0.95rem;
+}
+
+/* ===========================
+   Badge Styling
+=========================== */
+.order-card .badge {
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 0.45em 0.75em;
+  border-radius: 8px;
+  text-transform: uppercase;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* ===========================
+   Progress Bar
+=========================== */
+.order-card .progress {
+  height: 8px;
+  border-radius: 5px;
+  background-color: var(--bg-progress);
+  margin-top: 0.5rem;
+}
+
+.order-card .progress-bar {
+  border-radius: 5px;
+  transition: width 0.5s ease;
+}
+
+/* ===========================
+   Address Box
+=========================== */
+.order-card .address-box {
+  border-radius: 8px;
+  padding: 10px 15px;
+  background-color: var(--bg-address);
+  box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.05);
+  margin-bottom: 10px;
+}
+
+.order-card .address-box p {
+  margin-bottom: 0.2rem;
+}
+
+/* ===========================
+   Download Invoice Button
+=========================== */
+.order-card .btn-outline-primary {
+  font-weight: 500;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+  width: 100%;
+  margin-top: 0.5rem;
+}
+
+.order-card .btn-outline-primary:hover {
+  background-color: var(--btn-hover-bg);
+  color: var(--btn-hover-text);
+  border-color: var(--btn-hover-bg);
+}
+
+/* ===========================
+   Small Text
+=========================== */
+.order-card small {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+/* ===========================
+   Light/Dark Mode Variables
+=========================== */
+:root {
+  --bg-primary: #f5f6fa;
+  --bg-card: #ffffff;
+  --bg-secondary: #ffffff;
+  --bg-address: #f8f9fa;
+  --bg-progress: #e9ecef;
+  --border-color: #e0e0e0;
+  --text-primary: #212529;
+  --text-muted: #6c757d;
+  --btn-hover-bg: #0d6efd;
+  --btn-hover-text: #ffffff;
+  --shadow: rgba(0, 0, 0, 0.12);
+}
+
+[data-theme='dark'] {
+  --bg-primary: #121212;
+  --bg-card: #1e1e1e;
+  --bg-secondary: #1e1e1e;
+  --bg-address: #2c2c2c;
+  --bg-progress: #2c2c2c;
+  --border-color: #333333;
+  --text-primary: #e0e0e0;
+  --text-muted: #b0b0b0;
+  --btn-hover-bg: #0d6efd;
+  --btn-hover-text: #ffffff;
+  --shadow: rgba(0, 0, 0, 0.5);
+}
+
+/* ===========================
+   Responsive
+=========================== */
+@media (max-width: 768px) {
+  .orders-container {
+    grid-template-columns: 1fr;
+  }
+
+  .order-card h5 {
+    font-size: 1.1rem;
+  }
+
+  .order-card p {
+    font-size: 0.9rem;
+  }
+
+  .order-card .btn-outline-primary {
+    font-size: 0.85rem;
+  }
+}
